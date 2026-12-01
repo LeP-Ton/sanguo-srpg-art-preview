@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="火纹三国 v2.3 人物立绘在线画廊">
+  <title>火纹三国 · v2.3 立绘画廊</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>火纹三国 · v2.3 立绘画廊</h1>
+  <p>点击立绘放大查看。</p>
+  <div class="stats" id="stats"></div>
+</header>
+<nav class="toolbar" aria-label="画廊筛选">
+  <button id="dialogueTab" aria-pressed="true">对话立绘</button>
+  <button id="armedTab" aria-pressed="false">持械／持物</button>
+  <input id="search" type="search" placeholder="搜索姓名、时期或资源 ID" aria-label="搜索立绘">
+  <button id="revisedOnly" aria-pressed="false">仅看返修</button>
+  <select id="background" aria-label="预览背景">
+    <option value="checker">透明棋盘</option>
+    <option value="light">浅色纯底</option>
+    <option value="dark">深色纯底</option>
+  </select>
+</nav>
+<main>
+  <p id="result" class="subnote" aria-live="polite"></p>
+  <div class="grid" id="gallery"></div>
+</main>
+<dialog id="detail" aria-labelledby="detailTitle">
+  <div class="dialog-top"><h2 id="detailTitle"></h2><button id="closeDetail">关闭</button></div>
+  <div class="detail-grid" id="detailImages"></div>
+</dialog>
+<script src="catalog.js"></script>
+<script src="gallery.js"></script>
+</body>
+</html>
